@@ -71,16 +71,16 @@ flowchart LR
 ### [`Linux Malware`](https://github.com/cybersecurity-dev/awesome-linux-malware-analysis) Detection
 
 #### [Static](https://github.com/cybersecurity-dev/awesome-static-linux-malware-analysis) Malware Detection
-* [Static Linux Malware Analysis](https://github.com/cybersecurity-dev/awesome-static-android-malware-analysis)
-* [Static Linux Malware Detection Scientific Research](https://github.com/cybersecurity-dev/awesome-static-android-malware-detection-scientific-research)
+* [Static Linux Malware Analysis](https://github.com/cybersecurity-dev/awesome-static-linux-malware-analysis)
+* [Static Linux Malware Detection Scientific Research](https://github.com/cybersecurity-dev/awesome-static-linux-malware-detection-scientific-research)
 
 #### [Dynamic](https://github.com/cybersecurity-dev/awesome-dynamic-linux-malware-analysis) Malware Detection
-* [Dynamic Linux Malware Analysis](https://github.com/cybersecurity-dev/awesome-dynamic-android-malware-analysis)
-* [Dynamic Linux Malware Detection Scientific Research](https://github.com/cybersecurity-dev/awesome-dynamic-android-malware-detection-scientific-research)
+* [Dynamic Linux Malware Analysis](https://github.com/cybersecurity-dev/awesome-dynamic-linux-malware-analysis)
+* [Dynamic Linux Malware Detection Scientific Research](https://github.com/cybersecurity-dev/awesome-dynamic-linux-malware-detection-scientific-research)
 
 #### Malware Detection with Graph Representation Learning
-* [Graph based Linux Malware Detection](https://github.com/cybersecurity-dev/awesome-graph-based-android-malware-detection)
-* [Graph based Linux Malware Detection Scientific Research](https://github.com/cybersecurity-dev/awesome-graph-based-android-malware-detection-scientific-research)
+* [Graph based Linux Malware Detection](https://github.com/cybersecurity-dev/awesome-graph-based-linux-malware-detection)
+* [Graph based Linux Malware Detection Scientific Research](https://github.com/cybersecurity-dev/awesome-graph-based-linux-malware-detection-scientific-research)
 
 ---
 
