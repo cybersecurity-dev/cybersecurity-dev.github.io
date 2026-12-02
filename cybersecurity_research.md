@@ -55,9 +55,11 @@ flowchart LR
 ### [`Android Malware`](https://github.com/cybersecurity-dev/awesome-android-malware-analysis) Detection
 
 #### [Static](https://github.com/cybersecurity-dev/awesome-static-android-malware-analysis) Malware Detection
+* [Static Android Malware Analysis](https://github.com/cybersecurity-dev/awesome-static-android-malware-analysis)
 * [Static Android Malware Detection Scientific Research](https://github.com/cybersecurity-dev/awesome-static-android-malware-detection-scientific-research)
 
 #### [Dynamic](https://github.com/cybersecurity-dev/awesome-dynamic-android-malware-analysis) Malware Detection
+* [Dynamic Android Malware Analysis](https://github.com/cybersecurity-dev/awesome-dynamic-android-malware-analysis)
 * [Dynamic Android Malware Detection Scientific Research](https://github.com/cybersecurity-dev/awesome-dynamic-android-malware-detection-scientific-research)
 
 #### Malware Detection with Graph Representation Learning
@@ -69,23 +71,27 @@ flowchart LR
 ### [`Linux Malware`](https://github.com/cybersecurity-dev/awesome-linux-malware-analysis) Detection
 
 #### [Static](https://github.com/cybersecurity-dev/awesome-static-linux-malware-analysis) Malware Detection
-* [Static Linux Malware Detection Scientific Research](https://github.com/cybersecurity-dev/awesome-static-linux-malware-detection-scientific-research)
+* [Static Linux Malware Analysis](https://github.com/cybersecurity-dev/awesome-static-android-malware-analysis)
+* [Static Linux Malware Detection Scientific Research](https://github.com/cybersecurity-dev/awesome-static-android-malware-detection-scientific-research)
 
 #### [Dynamic](https://github.com/cybersecurity-dev/awesome-dynamic-linux-malware-analysis) Malware Detection
-* [Dynamic Linux Malware Detection Scientific Research](https://github.com/cybersecurity-dev/awesome-dynamic-windows-malware-detection-scientific-research)
+* [Dynamic Linux Malware Analysis](https://github.com/cybersecurity-dev/awesome-dynamic-android-malware-analysis)
+* [Dynamic Linux Malware Detection Scientific Research](https://github.com/cybersecurity-dev/awesome-dynamic-android-malware-detection-scientific-research)
 
 #### Malware Detection with Graph Representation Learning
-* [Graph based Linux Malware Detection](https://github.com/cybersecurity-dev/awesome-graph-based-windows-malware-detection)
-* [Graph based Linux Malware Detection Scientific Research](https://github.com/cybersecurity-dev/awesome-graph-based-windows-malware-detection-scientific-research)
+* [Graph based Linux Malware Detection](https://github.com/cybersecurity-dev/awesome-graph-based-android-malware-detection)
+* [Graph based Linux Malware Detection Scientific Research](https://github.com/cybersecurity-dev/awesome-graph-based-android-malware-detection-scientific-research)
 
 ---
 
 ### [`Windows Malware`](https://github.com/cybersecurity-dev/awesome-windows-malware-analysis) Detection
 
 #### [Static](https://github.com/cybersecurity-dev/awesome-static-windows-malware-analysis) Malware Detection
+* [Static Windows Malware Analysis](https://github.com/cybersecurity-dev/awesome-static-windows-malware-analysis)
 * [Static Windows Malware Detection Scientific Research](https://github.com/cybersecurity-dev/awesome-static-windows-malware-detection-scientific-research)
 
 #### [Dynamic](https://github.com/cybersecurity-dev/awesome-dynamic-windows-malware-analysis) Malware Detection
+* [Dynamic Windows Malware Analysis](https://github.com/cybersecurity-dev/awesome-dynamic-windows-malware-analysis)
 * [Dynamic Windows Malware Detection Scientific Research](https://github.com/cybersecurity-dev/awesome-dynamic-windows-malware-detection-scientific-research)
 
 #### Malware Detection with Graph Representation Learning
