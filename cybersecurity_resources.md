@@ -69,11 +69,10 @@ style A fill:none,color:#00FFFF,stroke:#FF00FF,stroke-width:10px
 - [Nikto](https://github.com/sullo/nikto) - Nikto web server scanner.
 
 ### AI-powered Assistant Tool
-- [CyberStrikeAI](https://github.com/Ed1s0nZ/CyberStrikeAI) - The system of action for AI-native cybersecurity—where intent becomes governed execution, evidence becomes operational memory, and every operation improves the next.
 - [HexStrike AI](https://github.com/0x4m4/hexstrike-ai) - [HexStrike](https://www.hexstrike.com/) AI MCP Agents is an advanced MCP server that lets AI agents (_Claude, GPT, Copilot, etc._) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
 
 ## Certifications
-* [GIAC Certified Forensic Analyst (`GCFA`)](https://www.giac.org/certifications/cyber-threat-intelligence-gcti)
+* [GIAC Certified Forensic Analyst (`GCFA`)](https://www.giac.org/certifications/certified-forensic-analyst-gcfa/)
 
 ## Blogs
 - [Firefox - Attack & Defense](https://attackanddefense.dev/)
@@ -96,9 +95,9 @@ style A fill:none,color:#00FFFF,stroke:#FF00FF,stroke-width:10px
 - [Bitdefender](https://www.bitdefender.com/blog/)
 - [Check Point](https://blog.checkpoint.com/)
 - [Cisco Talos](https://blog.talosintelligence.com/)
-- [Cybereason](https://www.cybereason.com/blog)
+- [LevelBlue (formerly Cybereason)](https://www.levelblue.com/blogs/levelblue-blog)
 - [CrowdStrike](https://www.crowdstrike.com/blog/)
-- [Elastic Security Labs](elastic.co/security-labs)
+- [Elastic Security Labs](https://www.elastic.co/security-labs)
 - [ESET](https://www.eset.com/blog)
 - [Fortinet](https://www.fortinet.com/blog)
 - [F‑Secure](https://www.f-secure.com/en/articles/)
@@ -152,7 +151,7 @@ style A fill:none,color:#00FFFF,stroke:#FF00FF,stroke-width:10px
 * [Threat Intelligence (Google Cloud)](https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/)
 * [Virus Bulletin Blog](https://blog.virustotal.com/feeds/posts/default)
 * [VirusTotal Blog](https://blog.virustotal.com/feeds/posts/default)
-* [WeLiveSecurity](https://www.welivesecurity.com/en/rss/feed/)
+* [WeLiveSecurity](https://www.eset.com/blog/en/rss/feed/)
 
 ---
 ---
