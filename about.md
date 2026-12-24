@@ -2,48 +2,39 @@
 layout: default
 title: About
 ---
-# About Me
-My research focuses on malware detection through the application of reverse engineering techniques across Windows, Linux, and Android platforms. 
-My areas of interest include:
 
-👨🏻‍💻 [C](https://github.com/cybersecurity-dev?tab=repositories&q=cprogramming&type=&language=&sort=name)/[C++](https://github.com/cybersecurity-dev?tab=repositories&q=&type=&language=c%2B%2B&sort=name) Programming,
+# About
 
-👨🏻‍💻 Intel/ARM [Assembly Language](https://github.com/cybersecurity-dev?tab=repositories&q=assembly-language&type=&language=&sort=name)
+I am a PhD researcher at [KU Leuven](https://www.kuleuven.be/english/) in Belgium. I work on malware detection for Windows, Linux and Android, combining reverse engineering with machine learning.
 
-👨🏻‍💻 Template metaprogramming, Functional Programming,
+Cyber Threat Defence Lab is where I share my projects, tools and curated reading lists.
 
-👨🏻‍💻 Offensive Software Development with [Rust](https://github.com/cybersecurity-dev?tab=repositories&q=rust&type=&language=&sort=name)
+## Research interests
 
-👨🏻‍💻 [Python](https://github.com/cybersecurity-dev?tab=repositories&q=&type=&language=python&sort=name), [Go](https://github.com/cybersecurity-dev?tab=repositories&q=golang&type=&language=&sort=name) and [F#](https://github.com/cybersecurity-dev?tab=repositories&q=fsharp&type=&language=&sort=name) Programming Language
+* **Malware analysis and detection** - static, dynamic and graph-based methods
+* **Advanced malware** - evasive, packed, fileless, oligomorphic, polymorphic and metamorphic malware
+* **Vulnerability research** - exploit development and smart contract security
+* **Network security** - traffic analysis and anomaly detection
 
-👨🏻‍💻 [Bash](https://github.com/cybersecurity-dev?tab=repositories&q=bash&type=&language=&sort=name) and [PowerShell](https://github.com/cybersecurity-dev?tab=repositories&q=powershell&type=&language=&sort=name) [Scripting Language](https://github.com/cybersecurity-dev?tab=repositories&q=scripting-language&type=&language=&sort=name)
+See [Cybersecurity Research](https://cyberthreatdefence.com/cybersecurity_research) for the full list of topics.
 
-👨🏻‍💻 [Reverse Engineering](https://github.com/cybersecurity-dev?tab=repositories&q=reverse&type=&language=&sort=name),
+## Selected projects
 
-👨🏻‍💻 [Malware Analysis](https://github.com/cybersecurity-dev?tab=repositories&q=Malware&type=&language=&sort=name),
+* [PackerScope](https://github.com/cybersecurity-dev/PackerScope) - analysis of packed executables
+* [LinuxShell2Features](https://github.com/cybersecurity-dev/LinuxShell2Features) - feature extraction from shell scripts for malware detection
+* [reVulnShield](https://github.com/cybersecurity-dev/reVulnShield) - remote vulnerability scanner
 
-👨🏻‍💻 [Vulnerability Research](https://github.com/cybersecurity-dev?tab=repositories&q=vulnerability&type=&language=&sort=name),
+## Technical skills
 
-👨🏻‍💻 Operating Systems,
+* **Languages** - C, C++, Python, x86 and ARM assembly
+* **Scripting** - Bash, PowerShell
+* **Systems** - Windows internals, Linux driver development
+* **Artificial intelligence** - machine learning, deep learning, graph neural networks (GNNs)
+* **AI frameworks** - PyTorch, scikit-learn, AutoML
+* **Threat analysis** - MITRE ATT&CK, open source intelligence (OSINT), supply chain attack detection and response
+* **Detection engineering** - YARA, Sigma
+* **Exploitation** - exploit development, binary exploitation
 
-👨🏻‍💻 Windows Internals
+## Contact
 
-👨🏻‍💻 [Linux Driver Development](https://github.com/cybersecurity-dev?tab=repositories&q=linux-driver&type=&language=&sort=name),
-
-👨🏻‍💻 [Compiler Development](https://github.com/cybersecurity-dev?tab=repositories&q=compiler&type=&language=&sort=name),
-
-👨🏻‍💻 [Exploit Development](https://github.com/cybersecurity-dev?tab=repositories&q=exploit&type=&language=&sort=name),
-
-👨🏻‍💻 [Network Traffic Analysis](https://github.com/cybersecurity-dev?tab=repositories&q=network-traffic&type=&language=&sort=name),
-
-👨🏻‍💻 [Malicious/Vulnerable Smart Contract](https://github.com/cybersecurity-dev?tab=repositories&q=smart-contract&type=&language=&sort=name) 
-
-👨🏻‍💻 [AI-Driven](https://github.com/cybersecurity-dev?tab=repositories&q=ai&type=&language=&sort=name) Cybersecurity Research
-
-👨🏻‍💻 [Smart Contracts](https://github.com/cybersecurity-dev?tab=repositories&q=smart-contracts&type=&language=&sort=name)
-
-I leverage artificial intelligence to advance cybersecurity solutions.
-
----
----
----
+GitHub: [cybersecurity-dev](https://github.com/cybersecurity-dev)
