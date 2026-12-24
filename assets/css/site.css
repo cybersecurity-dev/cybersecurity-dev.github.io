@@ -1,0 +1,57 @@
+/* Site additions on top of jekyll-theme-hacker. */
+
+/* Menu */
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+  margin-top: 12px;
+}
+
+.site-nav details {
+  position: relative;
+}
+
+.site-nav summary {
+  color: #63c0f5;
+  cursor: pointer;
+}
+
+.site-nav [aria-current="page"] {
+  color: #b5e853;
+}
+
+.site-nav .menu {
+  position: absolute;
+  z-index: 10;
+  top: 100%;
+  left: 0;
+  margin-top: 6px;
+  padding: 10px 16px;
+  background: #151515;
+  border: 1px dashed #b5e853;
+  white-space: nowrap;
+}
+
+.site-nav .menu a {
+  display: block;
+  padding: 4px 0;
+}
+
+/* On narrow screens an open group takes its own full-width row. */
+@media (max-width: 700px) {
+  .site-nav details[open] {
+    flex-basis: 100%;
+  }
+
+  .site-nav .menu {
+    position: static;
+    white-space: normal;
+  }
+}
+
+/* Footer */
+.site-footer {
+  padding: 20px 0;
+  border-top: 1px dashed #b5e853;
+}

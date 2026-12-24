@@ -5,7 +5,7 @@ is_project_page: true
 
 # Name of website
 title: Cyber Defence
-description: Specifically focuses on defending against external threats and attacks.
+description: Malware detection, reverse engineering and vulnerability research projects, tools and curated lists.
 # Your name to show in the footer
 author: PhD Researcher
 
@@ -24,3 +24,7 @@ header_pages:
   - development_toolkit.md
   - my_awesome_lists.md
   - aboutme.md
+
+# Not part of the published site
+exclude:
+  - CHANGELOG.md

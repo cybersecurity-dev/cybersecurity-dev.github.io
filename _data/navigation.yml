@@ -1,0 +1,36 @@
+# Site menu, rendered by _layouts/default.html.
+# An entry has either a `url` (plain link) or `pages` (drop-down group).
+- title: Home
+  url: /
+- title: Research
+  pages:
+    - title: Cybersecurity Research
+      url: /cybersecurity_research
+    - title: Vulnerability Research
+      url: /vulnerability_research
+- title: Learn
+  pages:
+    - title: Computer Science
+      url: /computer_science
+    - title: Malware Analysis Resources
+      url: /malware_analysis_resources
+    - title: Cybersecurity Resources
+      url: /cybersecurity_resources
+    - title: Threat Modeling
+      url: /threat_modeling
+    - title: Cybersecurity in Belgium
+      url: /cybersecurity_in_belgium
+- title: Tools
+  pages:
+    - title: Cybersecurity Projects
+      url: /cybersecurity
+    - title: Development Toolkit
+      url: /development_toolkit
+    - title: Reverse Engineering Tools
+      url: /reverse_engineering_tools
+    - title: Online Malware Analysis Tools
+      url: /online_malware_anaysis_tools
+- title: Awesome Lists
+  url: /my_awesome_lists
+- title: About
+  url: /about
