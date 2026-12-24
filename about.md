@@ -29,6 +29,7 @@ See [Cybersecurity Research](https://cyberthreatdefence.com/cybersecurity_resear
 * **Languages** - C, C++, Python, x86 and ARM assembly
 * **Scripting** - Bash, PowerShell
 * **Systems** - Windows internals, Linux driver development
+* **Reverse engineering** - Ghidra, IDA Pro, Binary Ninja, radare2
 * **Artificial intelligence** - machine learning, deep learning, graph neural networks (GNNs)
 * **AI frameworks** - PyTorch, scikit-learn, AutoML
 * **Threat analysis** - MITRE ATT&CK, open source intelligence (OSINT), supply chain attack detection and response
